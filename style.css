@@ -1,3 +1,5 @@
+
+
 *{
     font-family: "Comic Sans MS", cursive, sans-serif;
     font-size: medium;
@@ -5,32 +7,20 @@
     box-sizing: border-box;
 }
 
-
-
-div {
-    display: flex; 
-    flex-wrap: wrap;
-    gap: 10px;
-
+.id{
+    background-color: yellow;
+}
+.id{
+    background-color: yellow;
 }
 
-div.id{
-    background: yellow;
-}
-
-div.id span,
-div.id {
-    background: yellow;
-}
-
-
-span.class {
+.class span{
     font-style: italic;
 }
 
 #H{
     width: 33.33%;
+    text-align: center;
     margin:0 auto;
-    display:flex;
-    justify-content: flex-end;
+    
 }
